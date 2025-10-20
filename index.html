@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="stylesheet"href="CSS/estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>Formularios HTML</h1>
+    </header>
+    <form>
+        <fieldset>
+            <!--Datos personales-->
+            <legend>Datos personales</legend>
+            <label>Nombre completo</label>
+            <input type="text" id="usuario" name="usuario" placeholder="juanito perez" required>
+            <label>Correo</label>
+            <input type="email" id="correo" name="correo" placeholder="abcde@dominio.com" required>
+            <label>Telefono/Celular</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="123456789" requiered>
+            <label>Fecha de Nacimiento</label>
+            <input type="date" id="nacimiento" name="nacimiento">
+            <div id="genero">
+                <span>Genero</span>
+                <label><input type="radio" name="genero" value="f">femenimo</label>
+                <label><input type="radio" name="genero" value="m">masculino</label>
+                <label><input type="radio" name="genero" value="default">Otro</label>
+            </div>
+            
+            <label>Color Favorito</label>
+            <input type="color" id="color" name="color">
+            <label>Materias Favoritas</label>
+            <div>
+                <label><input type="checkbox" name="materias" value="matematicas">Matematicas</label>
+                <label><input type="checkbox" name="materias" value="lenguaje">Lenguaje</label>
+                <label><input type="checkbox" name="materias" value="historia">Historia</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+        <!--Acceso del usuario/User Password-->
+        <legend>Acceso de usuario</legend>
+        <label>Usuario</label>
+        <input type="text" id="usuario" name="usuario" placeholder="juanito perez" required>
+        <label>Contraseña</label>
+        <input type="password" id="clave" name="clave" required>
+        <label>Rol</label>
+        <select id="rol" name="rol">
+            <option value="default">Selecciona tu Rol</opcion>
+            <option value="estudiante">Estudiante</opcion>
+            <option value="docente">Docente</opcion>
+            <option value="admin">Administrador</opcion>
+        </select>
+        </fieldset>
+
+        <fieldset>
+            <!--Preferencais de usuario-->
+            <legend>Preferencias de usuario</legend>
+
+            <label>Nivel de Ingles (0-10)</label>
+            <input type="range" id="ingles" name="nivel_ingles" min="0" max="10" step="1">
+            <label>Hora favorita</label>
+            <input type="time" id="hora" name="horafav">
+            <label>Mes favorito</label>
+            <input type="month" id="mes" name="mes">
+
+            <label>Descripcion del usuario</label>
+            <textarea placeholder="escriba un poco sobre usted"></textarea>
+
+            <fieldset>
+                <legend>Subida de Datos</legend>
+
+                <label>Suba su CV</label>
+                <input type="file" id="cv" name="cv" accept=".pdf, .xms, .csv, .doc">
+
+            </fieldset>
+
+            <!--Botones de Formulario-->
+            <button type="reset">Limpiar</button>
+            <button type="submit">Enviar</button>
+
+        </fieldset>
+
+    </form>
+</body>
+</html>
